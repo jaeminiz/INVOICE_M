@@ -1,0 +1,5 @@
+{
+  "name": "개발_마르센 인보이스 PDF, 엑셀 자동 생성 에이전트 V2.0",
+  "description": "작업 요청서를 기반으로 자동 생성된 MARSEN 인보이스 웹 애플리케이션입니다.",
+  "requestFramePermissions": []
+}

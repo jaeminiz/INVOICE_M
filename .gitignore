@@ -1,0 +1,12 @@
+node_modules/
+build/
+dist/
+generated/
+coverage/
+.DS_Store
+*.log
+*.xls
+*.xlsx
+.env*
+!.env.example
+.git.codex-backup-*/
